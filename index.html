@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyFlow</title>
+
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+
+<body>
+
+    <header>
+        <button id="theme-toggle"></button>
+        </button>
+        <h1>📚 Study-Together</h1>
+        <p>Your smart study planner</p>
+        <p>NODO TG3DO T9RAW MAKAYNCH DEHK</p>
+    </header>
+
+    <main>
+<section class="timer">
+    <h2>⏱️ Study Timer</h2>
+
+    <div id="timer">25:00</div>
+
+    <div class="timer-progress">
+        <div id="timerFill"></div>
+    </div>
+
+    <button id="startBtn">▶ Start</button>
+    <button id="pauseBtn">⏸ Pause</button>
+    <button id="resetBtn">🔄 Reset</button>
+    <div class="timer-modes">
+
+    <button onclick="setTimer(25)">
+        Focus
+    </button>
+
+    <button onclick="setTimer(5)">
+        Short Break
+    </button>
+
+    <button onclick="setTimer(15)">
+        Long Break
+    </button>
+
+</div>
+
+</section>
+        <section class="welcome">
+            <h2>Welcome back! 👋</h2>
+            <p>Let's make today a productive day.</p>
+        </section>
+
+        <section class="progress">
+            <h2>Today's Progress</h2>
+
+            <div class="progress-box">
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+
+                <p>60% completed</p>
+            </div>
+        </section>
+
+        <section class="subjects">
+
+            <h2>📖 My Subjects</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <span>📐</span>
+                    <h3>Mathematics</h3>
+                    <p>Practice exercises</p>
+                </div>
+
+                <div class="card">
+                    <span>⚛️</span>
+                    <h3>Physics</h3>
+                    <p>Review today's lesson</p>
+                </div>
+
+                <div class="card">
+                    <span>💻</span>
+                    <h3>Programming</h3>
+                    <p>Practice HTML & CSS</p>
+                </div>
+
+            </div>
+
+        </section>
+<section class="stats">
+
+    <div class="stat-card">
+        <span>⏱️</span>
+        <h3 id="focusMinutes">0 min</h3>
+        <p>Focus Today</p>
+    </div>
+
+    <div class="stat-card">
+        <span>✅</span>
+        <h3 id="completedTasks">0</h3>
+        <p>Tasks Done</p>
+    </div>
+
+    <div class="stat-card">
+        <span>🔥</span>
+        <h3>5 days</h3>
+        <p>Study Streak</p>
+    </div>
+
+</section>
+        <section class="tasks">
+
+    <h2>✅ Today's Tasks</h2>
+    <div class="add-task">
+    <input
+        type="text"
+        id="newTask"
+        placeholder="What do you want to study?"
+    >
+
+    <button id="addTaskBtn">
+        + Add Task
+    </button>
+</div>
+
+    <label>
+        <input type="checkbox" class="task">
+        Study Mathematics
+    </label>
+
+    <label>
+        <input type="checkbox" class="task">
+        Review Physics
+    </label>
+
+    <label>
+        <input type="checkbox" class="task">
+        Practice HTML & CSS
+    </label>
+
+    <label>
+        <input type="checkbox" class="task">
+        Study for 3 hour
+    </label>
+
+    <div class="progress-text">
+        <span id="taskProgress">0%</span> completed
+    </div>
+
+    <div class="task-progress">
+        <div id="taskFill"></div>
+    </div>
+
+</section>
+
+    </main>
+<section class="motivation">
+    <h2>🌿 Feeling unmotivated?</h2>
+    <p>Choose something to help you get your focus back.</p>
+
+    <div class="motivation-buttons">
+
+        <a href="https://youtu.be/IdjDjxNn9ws?si=fVlPi7qzdWz-DWJ9"
+           target="_blank"
+           class="motivation-btn">
+            📚 Study With Me
+        </a>
+
+        <a href="https://youtu.be/wnHW6o8WMas?si=2jdZ4XYiJvx9A_xV"
+           target="_blank"
+           class="motivation-btn">
+            🔥 Motivation Boost
+        </a>
+
+        <a href="https://youtu.be/lTRiuFIWV54?si=ys18Ccu6QKjJLlxu"
+           target="_blank"
+           class="motivation-btn">
+            🎧 Lo-fi Focus
+        </a>
+
+    </div>
+
+    <button id="surpriseBtn">
+        🎲 Surprise Me
+    </button>
+
+</section>
+
+    <footer>
+        <p>Made with love for students lfo9ara2 bhali </p>
+        <P> YLH 7AYED 3LYA SALITO MUHEHEHE</P>
+
+        <p> hako 9elb hit 9rito mzyan 💕 </p>
+    </footer>
+</section>
+<script src="script.js"></script>
+</body>
+
+</html>

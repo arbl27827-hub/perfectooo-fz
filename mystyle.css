@@ -1,0 +1,403 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F6E7C8;
+    color: #3F5A3C;
+    padding: 30px;
+}
+
+header {
+    text-align: center;
+    background: #8FCB72;
+    color: #FFF7E8;
+    padding: 35px;
+    border-radius: 20px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+section {
+    background: #FFF8E8;
+    padding: 25px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px rgba(92, 67, 39, 0.12);
+}
+
+.welcome {
+    border-left: 6px solid #C98A4B;
+}
+
+.welcome h2,
+.progress h2,
+.subjects h2,
+.tasks h2 {
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    height: 15px;
+    background: #E8CFA8;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 60%;
+    height: 100%;
+    background: #76B85B;
+}
+
+.progress-box p {
+    margin-top: 10px;
+    color: #5E934C;
+    font-weight: bold;
+}
+
+.cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 200px;
+    padding: 20px;
+
+    background: #F2D7B2;
+    border-radius: 15px;
+
+    transition:
+        transform .3s ease,
+        box-shadow .3s ease;
+}
+
+.card:hover {
+    transform:
+        translateY(-8px)
+        scale(1.02);
+
+    box-shadow:
+        0 15px 30px rgba(201, 138, 75, 0.45);
+}
+
+.card span {
+    font-size: 30px;
+}
+
+.card h3 {
+    margin: 10px 0;
+}
+
+.tasks label {
+    display: block;
+    padding: 15px;
+    margin: 10px 0;
+    background: #F2D7B2;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.tasks input {
+    margin-right: 10px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #8A6B47;
+}
+#timer {
+    font-size: 55px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    color: #69A94F;
+}
+
+.timer {
+    text-align: center;
+}
+
+.timer-modes {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.timer-modes button {
+    border: none;
+    background: #F2D7B2;
+    color: #5E934C;
+    padding: 10px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.timer-modes button:hover {
+    background: #D89A59;
+    color: #FFF7E8;
+}
+
+.timer-progress {
+    width: 100%;
+    height: 12px;
+    background: #E8CFA8;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#timerFill {
+    width: 0%;
+    height: 100%;
+    background: #76B85B;
+    transition: width 1s linear;
+}
+
+.timer button {
+    margin: 5px;
+}
+.progress-text {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #5E934C;
+}
+
+.task-progress {
+    width: 100%;
+    height: 12px;
+    background: #E8CFA8;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+#taskFill {
+    width: 0%;
+    height: 100%;
+    background: #D89A59;
+    transition: width 0.4s ease;
+}
+.theme-toggle {
+    position:absolute;
+    top: 20px;
+    border: none;
+    background: #F6E7C8;
+    color: #8B5E3C;
+    padding: 10px 14px;
+    border-radius: 50px;
+    font-size: 20px;
+    cursor:pointer;
+}
+header {
+    position: relative;
+}
+body.dark {
+    background: #536B49;
+}
+body.dark.card,
+body.dark.tasks label {
+    background: #6F875F;
+}
+body.dark.card,
+body.dark .tasks label {
+    background:#6F875F;
+
+}
+body.dark.progress-bar,
+body.dark.task-progress,
+body.dak.timer-progress {
+    background: #8B7355;
+}
+body.dark footer {
+    color: #E8CFA8;
+}
+.add-task {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.add-task input {
+    flex: 1;
+    border: 2px solid #DDBB8B;
+    padding: 14px;
+    border-radius: 12px;
+    outline: none;
+    font-size: 15px;
+}
+
+.add-task input:focus {
+    border-color: #76B85B;
+}
+
+.add-task button {
+    border: none;
+    background: #C98A4B;
+    color: #FFF7E8;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.add-task button:hover {
+    transform: translateY(-2px);
+}
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+.stat-card {
+    background: #F4CFA1;
+    padding: 22px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(92, 67, 39, .12);
+}
+
+.stat-card span {
+    font-size: 30px;
+}
+
+.stat-card h3 {
+    color: #69A94F;
+    margin: 10px 0 5px;
+    font-size: 25px;
+}
+
+.stat-card p {
+    color: #8A6B47;
+}
+@media (max-width: 700px) {
+
+    body {
+        padding: 12px;
+    }
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    #timer {
+        font-size: 45px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    .add-task {
+        flex-direction: column;
+    }
+
+    .add-task button {
+        width: 100%;
+    }
+
+}
+.motivation {
+    text-align: center;
+    background: #F4CFA1;
+    padding: 30px;
+    border-radius: 18px;
+    margin-bottom: 20px;
+
+    box-shadow:
+        0 5px 20px rgba(92, 67, 39, 0.12);
+}
+
+.motivation h2 {
+    color: #3F5A3C;
+    margin-bottom: 10px;
+}
+
+.motivation p {
+    color: #8A6B47;
+    margin-bottom: 20px;
+}
+
+.motivation-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.motivation-btn {
+    text-decoration: none;
+
+    background: #76B85B;
+    color: #FFF7E8;
+
+    padding: 12px 20px;
+    border-radius: 20px;
+
+    font-weight: bold;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+.motivation-btn:hover {
+    background: #C98A4B;
+    transform: translateY(-3px);
+}
+
+#surpriseBtn {
+    border: none;
+
+    background: #C98A4B;
+    color: #FFF7E8;
+
+    padding: 12px 25px;
+    border-radius: 20px;
+
+    font-weight: bold;
+    font-size: 15px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+#surpriseBtn:hover {
+    background: #69A94F;
+    transform: scale(1.05);
+}
